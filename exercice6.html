@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice X</h1>
+    <!-- Votre contenu HTML ici -->
+
+    <script>
+      // Votre code JavaScript ici
+      // ERREUR 1 : Un nom de variable ne peut pas commencer par un chiffre.
+        // Correction : on écrit "premier" en toutes lettres.
+        let premierPrix = 100;
+
+        // ERREUR 2 : Un nom de variable ne peut pas contenir d'espaces.
+        // Correction : on colle les mots et on met une majuscule au second (camelCase).
+        let deuxiemePrix = 80;
+
+        // ERREUR 3 : Le signe moins (-) est l'opérateur de soustraction, pas autorisé dans un nom.
+        // Correction : on utilise le camelCase.
+        let prixMinimum = 50;
+
+        // ERREUR 4 : "var" est un mot réservé du langage JavaScript.
+        // Correction : on choisit un autre nom descriptif.
+        let prixVariable = 200;
+
+        // ERREUR 5 (Convention) : "PrixMaximum" commence par une majuscule (PascalCase).
+        // En JavaScript standard, les variables commencent par une minuscule.
+        let prixMaximum = 300;
+
+        // Calcul de la moyenne (en utilisant les nouveaux noms corrigés)
+        let prixMoyen = (premierPrix + deuxiemePrix + prixMinimum + prixVariable + prixMaximum) / 5;
+
+        // --- AFFICHAGE DEMANDÉ ---
+
+        console.log("Le prix moyen : " + prixMoyen);
+        console.log("Le prix minimum est : " + prixMinimum);
+        console.log("Le prix maximum est : " + prixMaximum);
+    </script>
+  </body>
+</html>
