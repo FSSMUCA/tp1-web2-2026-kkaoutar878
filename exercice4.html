@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+  </head>
+  <body>
+    <h1>Exercice 4</h1>
+    <!-- Votre contenu HTML ici -->
+
+    <script>
+      // Votre code JavaScript ici
+       let prenom = window.prompt("Quel est votre prénom ?");
+
+        // --- ÉTAPE 2 : Demander l'âge ---
+        let ageSaisi = window.prompt("Quel est votre âge ?");
+
+        // --- ÉTAPE 3 : Convertir l'âge en nombre ---
+        // prompt renvoie toujours du texte (ex: "20").
+        // On utilise Number() pour le transformer en nombre entier.
+        let age = Number(ageSaisi);
+
+        // --- ÉTAPE 4 : Calculer l'année de naissance ---
+        // On récupère l'année actuelle dynamiquement pour que le calcul soit toujours juste.
+        const anneeActuelle = new Date().getFullYear();
+        let anneeNaissance = anneeActuelle - age;
+
+        // --- ÉTAPE 5 : Afficher une alerte de bienvenue ---
+        // On vérifie si l'utilisateur a bien entré un prénom avant d'afficher l'alerte.
+        if (prenom !== null && prenom !== "") {
+            window.alert(`Bonjour, ${prenom} !`);
+        }
+
+        // --- ÉTAPE 6 : Demander une confirmation ---
+        // window.confirm pose une question et renvoie true (OK) ou false (Annuler).
+        let confirmation = window.confirm("Voulez-vous voir vos informations dans la console ?");
+
+        // --- ÉTAPE 7 : Afficher dans la console si l'utilisateur accepte ---
+        if (confirmation) {
+            console.log("--- Profil Utilisateur ---");
+            console.log("Prénom :", prenom);
+            console.log("Âge :", age);
+            console.log("Année de naissance :", anneeNaissance);
+        }
+    </script>
+  </body>
+</html>

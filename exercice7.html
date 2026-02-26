@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice 7 </title>
+</head>
+<body>
+
+    <h1>Calculatrice de cercle</h1>
+    
+    <!-- Les conteneurs vides qui seront remplis par JS -->
+    <div id="rayon"></div>
+    <div id="perimetre"></div>
+    <div id="surface"></div>
+
+    <script>
+        // 1. Déclarer la constante PI
+        // Math.PI est une valeur prédéfinie en JS (~3.14159)
+        const PI = Math.PI;
+
+        // 2. Demander le rayon à l'utilisateur
+        let rayonSaisi = window.prompt("Veuillez entrer le rayon du cercle (en cm) :");
+
+        // Convertir la saisie (texte) en nombre
+        let rayon = Number(rayonSaisi);
+
+        // 3. Calculer le Périmètre (2 * PI * r)
+        let perimetre = 2 * PI * rayon;
+
+        // Calculer la Surface (PI * r * r)
+        let surface = PI * rayon * rayon;
+
+        // 4. Préparer l'affichage avec arrondi
+        // .toFixed(2) convertit le nombre en chaîne de caractères et garde 2 chiffres après la virgule.
+        let perimetreArrondi = perimetre.toFixed(2);
+        let surfaceArrondie = surface.toFixed(2);
+
+        // 5. Afficher dans les <div> correspondants via innerHTML
+        document.getElementById("rayon").innerHTML = "Rayon : " + rayon + " cm";
+        
+        document.getElementById("perimetre").innerHTML = "Périmètre : " + perimetreArrondi + " cm";
+        
+        document.getElementById("surface").innerHTML = "Surface : " + surfaceArrondie + " cm²";
+    </script>
+
+</body>
+</html>
